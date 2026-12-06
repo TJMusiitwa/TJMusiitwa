@@ -43,61 +43,60 @@ Last Updated: Sunday, December 6th, 2026, 3:14:01 PM
 
 ## Coding Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-8%2C041%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-8%2C071%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-767%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-796%20hrs%2052%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.21%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-28.05%20million%20lines%20of%20code-blue?style=flat)
 
-**I'm a Night 🦉** 
+**I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2815 commits        █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
-🌆 Daytime                4350 commits        ███████░░░░░░░░░░░░░░░░░░   28.76 % 
-🌃 Evening                4166 commits        ███████░░░░░░░░░░░░░░░░░░   27.55 % 
-🌙 Night                  3793 commits        ██████░░░░░░░░░░░░░░░░░░░   25.08 % 
+🌞 Morning                17355 commits       ████████░░░░░░░░░░░░░░░░░   31.46 % 
+🌆 Daytime                26305 commits       ████████████░░░░░░░░░░░░░   47.68 % 
+🌃 Evening                7774 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+🌙 Night                  3731 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1905 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
-Tuesday                  3267 commits        █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
-Wednesday                2887 commits        █████░░░░░░░░░░░░░░░░░░░░   19.09 % 
-Thursday                 2604 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
-Friday                   2004 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
-Saturday                 1159 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Sunday                   1298 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+Monday                   8682 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+Tuesday                  12843 commits       ██████░░░░░░░░░░░░░░░░░░░   23.28 % 
+Wednesday                11925 commits       █████░░░░░░░░░░░░░░░░░░░░   21.62 % 
+Thursday                 10108 commits       █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+Friday                   9055 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
+Saturday                 1238 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+Sunday                   1314 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 6 mins (86.41%)
+⏱ AI Coding Time: 29 hrs 33 mins (90.79%)
 
-✍️ 9,074 lines written by AI, 176 lines written by hand (98.1% AI-written)
+✍️ 19,831 lines written by AI, 93 lines written by hand (99.53% AI-written)
 
-🔤 15,390,896 Input Tokens, 2,196,785 Output Tokens
+🔤 21,217,654 Input Tokens, 3,074,506 Output Tokens
 
-💵 $316.39 Estimated AI Cost This Week
+💵 $251.80 Estimated AI Cost This Week
 
-🧠 127 AI Sessions, 465 AI Prompts
+🧠 166 AI Sessions, 391 AI Prompts
 
-Opus                     6,483 lines         ████████████████░░░░░░░░░   63.37 % 
-GPT                      3,427 lines         ████████░░░░░░░░░░░░░░░░░   33.50 % 
-Sonnet                   282 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
-Code                     27 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
-Codex-Vscode             9 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Opus                     13,454 lines        ████████████████░░░░░░░░░   63.80 % 
+GPT                      7,235 lines         █████████░░░░░░░░░░░░░░░░   34.31 % 
+Sonnet                   399 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.1% of written lines came from AI
-📄 Detailed Prompter — average 1,167 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.58% of changed lines were hand-edited
+🤖 AI-Driven — 99.53% of written lines came from AI
+📚 Verbose Prompter — average 1,656 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 2.42% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/11/2026 23:38:17 UTC
+ Last Updated on 06/12/2026 20:02:03 UTC
 <!--END_SECTION:waka-->
 
 <details>
